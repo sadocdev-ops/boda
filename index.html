@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Nos Casamos 💍</title>
+
+  <!-- FAVICON -->
+  <link rel="icon" href="data:image/svg+xml,
+  <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>
+    <text y='.9em' font-size='90'>💍</text>
+  </svg>">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- EFECTOS -->
+  <div id="effects"></div>
+
+  <main class="card">
+
+    <!-- ⏳ CONTADOR ARRIBA CENTRADO -->
+    <div id="countdown">
+      <div class="time"><span id="days">0</span><small>DÍAS</small></div>
+      <div class="time"><span id="hours">0</span><small>HORAS</small></div>
+      <div class="time"><span id="minutes">0</span><small>MIN</small></div>
+      <div class="time"><span id="seconds">0</span><small>SEG</small></div>
+    </div>
+
+    <div class="content">
+      <h1 id="title">&nbsp;</h1>
+      <p id="text"></p>
+    </div>
+
+    <button id="action">Toca para continuar</button>
+  </main>
+
+  <!-- AUDIO -->
+  <audio id="music" autoplay loop playsinline>
+    <source src="cancion.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
